@@ -1,0 +1,33 @@
+name: Release XP starter code
+
+# Push a tag such as xp-v1.0.0 to publish xp-code/*.xml. awxops downloads these
+# files from releases/latest, so keep the names and only release XP code here.
+on:
+  push:
+    tags: ["xp-v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the files
+        run: |
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          for name in ("core", "awxcss", "awxjs"):
+              path = f"xp-code/{name}.xml"
+              items = ET.parse(path).getroot().findall("channel/item")
+              assert items, f"{path} has no items"
+              # Left behind when a file goes through the WP Admin importer with "rewrite URLs" ticked
+              assert "/%5B" not in open(path, encoding="utf-8").read(), f"{path} has broken shortcode links"
+              print(path, len(items), "items")
+          PY
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: gh release create "$TAG" -R "$GITHUB_REPOSITORY" --title "$TAG" --notes "Awesome XP starter code for new sites." --latest xp-code/core.xml xp-code/awxcss.xml xp-code/awxjs.xml
