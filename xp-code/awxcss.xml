@@ -26,24 +26,24 @@
 >
 
 <channel>
-	<title>awxd.wordpoets.com</title>
-	<link>http://awxd.wordpoets.com</link>
+	<title>Awesome XP starter code</title>
+	<link>https://example.com</link>
 	<description></description>
 	<pubDate>Fri, 25 Dec 2026 18:27:13 +0000</pubDate>
 	<language>en-US</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
-	<wp:base_site_url>http://awxd.wordpoets.com</wp:base_site_url>
-	<wp:base_blog_url>http://awxd.wordpoets.com</wp:base_blog_url>
+	<wp:base_site_url>https://example.com</wp:base_site_url>
+	<wp:base_blog_url>https://example.com</wp:base_blog_url>
 
-		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[amit]]></wp:author_login><wp:author_email><![CDATA[amit+axd@wpoets.com]]></wp:author_email><wp:author_display_name><![CDATA[amit]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[awesome-xp]]></wp:author_login><wp:author_email><![CDATA[]]></wp:author_email><wp:author_display_name><![CDATA[awesome-xp]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
 
 				
 		<item>
 		<title>stylesheet</title>
-		<link>http://awxd.wordpoets.com/?post_type=m_awxcss&#038;p=1793</link>
+		<link>https://example.com/?post_type=m_awxcss&#038;p=1793</link>
 		<pubDate>Sat, 23 May 2026 08:54:11 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">https://zero.thecancerus.com/?post_type=m_awxcss&#038;p=1793</guid>
+		<dc:creator><![CDATA[awesome-xp]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=m_awxcss&#038;p=1793</guid>
 		<description></description>
 		<content:encoded><![CDATA[[css.minify]
 	@layer tokens, base, blocks, sections;
@@ -63,25 +63,13 @@
 		<wp:post_type><![CDATA[m_awxcss]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_awx_code_last_sync]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:3:{s:6:"run_id";s:36:"6704068a-3b11-4234-8fe8-5581f8c9bc0e";s:4:"time";i:1794494166;s:4:"hash";s:64:"1a6fa8ebe38fa0978310bf691a8127791de7fefe062f0da6ebe3adb47e23991f";}]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_lock]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1798217649:1]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 					<item>
 		<title>classless</title>
-		<link>http://awxd.wordpoets.com/?post_type=m_awxcss&#038;p=1801</link>
+		<link>https://example.com/?post_type=m_awxcss&#038;p=1801</link>
 		<pubDate>Mon, 25 May 2026 11:04:51 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">https://zero.thecancerus.com/?post_type=m_awxcss&#038;p=1801</guid>
+		<dc:creator><![CDATA[awesome-xp]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=m_awxcss&#038;p=1801</guid>
 		<description></description>
 		<content:encoded><![CDATA[//**
  * Awesome CSS — Classless Base (Editorial Content) v0.1.0
@@ -510,21 +498,13 @@
 		<wp:post_type><![CDATA[m_awxcss]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_awx_code_last_sync]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:3:{s:6:"run_id";s:36:"6704068a-3b11-4234-8fe8-5581f8c9bc0e";s:4:"time";i:1794494159;s:4:"hash";s:64:"aee6532ce8bbccae47983a4fdb62806603f00eb061537b385222f91a0024d345";}]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 					<item>
 		<title>reset</title>
-		<link>http://awxd.wordpoets.com/?post_type=m_awxcss&#038;p=1804</link>
+		<link>https://example.com/?post_type=m_awxcss&#038;p=1804</link>
 		<pubDate>Mon, 25 May 2026 11:19:24 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">https://zero.thecancerus.com/?post_type=m_awxcss&#038;p=1804</guid>
+		<dc:creator><![CDATA[awesome-xp]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=m_awxcss&#038;p=1804</guid>
 		<description></description>
 		<content:encoded><![CDATA[//**
  * Awesome CSS — Reset v0.1.0
@@ -642,14 +622,6 @@
 		<wp:post_type><![CDATA[m_awxcss]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_awx_code_last_sync]]></wp:meta_key>
-		<wp:meta_value><![CDATA[a:3:{s:6:"run_id";s:36:"6704068a-3b11-4234-8fe8-5581f8c9bc0e";s:4:"time";i:1794494163;s:4:"hash";s:64:"522dc2c4c318adaf81fde66f708bd5a2826c739ae385de08e9e74d0a11d7df5e";}]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 				</channel>
 </rss>

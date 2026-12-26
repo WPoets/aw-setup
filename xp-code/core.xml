@@ -26,24 +26,24 @@
 >
 
 <channel>
-	<title>awxd.wordpoets.com</title>
-	<link>http://awxd.wordpoets.com</link>
+	<title>Awesome XP starter code</title>
+	<link>https://example.com</link>
 	<description></description>
 	<pubDate>Fri, 25 Dec 2026 18:47:54 +0000</pubDate>
 	<language>en-US</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
-	<wp:base_site_url>http://awxd.wordpoets.com</wp:base_site_url>
-	<wp:base_blog_url>http://awxd.wordpoets.com</wp:base_blog_url>
+	<wp:base_site_url>https://example.com</wp:base_site_url>
+	<wp:base_blog_url>https://example.com</wp:base_blog_url>
 
-		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[amit]]></wp:author_login><wp:author_email><![CDATA[amit+axd@wpoets.com]]></wp:author_email><wp:author_display_name><![CDATA[amit]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[awesome-xp]]></wp:author_login><wp:author_email><![CDATA[]]></wp:author_email><wp:author_display_name><![CDATA[awesome-xp]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
 
 				
 		<item>
 		<title>services</title>
-		<link>http://awxd.wordpoets.com/?awesome_core=services</link>
+		<link>https://example.com/?awesome_core=services</link>
 		<pubDate>Wed, 10 Apr 2019 08:32:49 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">http://dc.wordpoets.com/?post_type=awesome_core&#038;p=18</guid>
+		<dc:creator><![CDATA[awesome-xp]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=awesome_core&#038;p=18</guid>
 		<description></description>
 		<content:encoded><![CDATA[[services.add db connection="cdn_code" service_label='DB Services' post_type='db_service' desc='database services' /]
 [services.add aw_form connection="cdn_code" service_label='AW Form Service' post_type='aw_form' desc='AW Form Service' /]
@@ -77,21 +77,13 @@ desc='Form Control Service' /]
 		<wp:post_type><![CDATA[awesome_core]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_lock]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1798223474:1]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 					<item>
 		<title>register</title>
-		<link>http://awxd.wordpoets.com/?awesome_core=register</link>
+		<link>https://example.com/?awesome_core=register</link>
 		<pubDate>Wed, 10 Apr 2019 08:43:40 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">http://dc.wordpoets.com/?post_type=awesome_core&#038;p=231</guid>
+		<dc:creator><![CDATA[awesome-xp]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=awesome_core&#038;p=231</guid>
 		<description></description>
 		<content:encoded><![CDATA[[register.menu_location]
 {
@@ -121,21 +113,13 @@ desc='Form Control Service' /]
 		<wp:post_type><![CDATA[awesome_core]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_lock]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1798216008:1]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 					<item>
 		<title>settings</title>
-		<link>http://awxd.wordpoets.com/?awesome_core=settings</link>
+		<link>https://example.com/?awesome_core=settings</link>
 		<pubDate>Wed, 10 Apr 2019 08:54:20 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">http://dc.wordpoets.com/?post_type=awesome_core&#038;p=558650</guid>
+		<dc:creator><![CDATA[awesome-xp]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=awesome_core&#038;p=558650</guid>
 		<description></description>
 		<content:encoded><![CDATA[	[templates.add settings]
 	//** Tabs: Will create 3 tabs... General Setting, Social Setting & Maintaneance settings **//
@@ -333,25 +317,19 @@ text-decoration: none;
   <div class="container">
     <div class="vertical-middle">
       <div class="row">
-        <div class="col-100 no-padding text-center logo">
-          <img src="https://www.wpoets.com/wp-content/uploads/2018/05/WPoets-logo.svg">
-        </div>
-      </div>
-      <div class="row">
         <div class="col-100 no-padding text-center">
           <div class="gap-4"></div>                     
           <div class="hidden-xs gap-2"></div>
-          <h4 class='no-margin'>We are under maintenace.</h4>
+          <h4 class='no-margin'>We are under maintenance.</h4>
           <div class="gap-3"></div>
           <div class="hidden-xs gap-4"></div>
           <p class='no-margin'></p>
-          <p ><strong>Please come back in an hour.</stong></p>
+          <p ><strong>Please come back in an hour.</strong></p>
           <div class="gap-3"></div>
           <div class="hidden-xs gap-2"></div>
          
           <div class="gap-4"></div>
           <div class="gap-2-vh"></div>
-          <p><a href="http://www.wpoets.com/" target="_blank" style="text-decoration: underline">WPoets Technology LLP</a> </p>
         </div>
       </div>
     </div>
@@ -371,23 +349,15 @@ text-decoration: none;
 		</wp:postmeta>
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[opt-favicon]]></wp:meta_key>
-		<wp:meta_value><![CDATA[https://www.wpoets.com/wp-content/uploads/2015/10/LOGO_24.png]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_lock]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1798215066:1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
 					<item>
 		<title>404-layout</title>
-		<link>http://awxd.wordpoets.com/?awesome_core=404-layout</link>
+		<link>https://example.com/?awesome_core=404-layout</link>
 		<pubDate>Thu, 11 Apr 2019 04:41:53 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">http://dc.wordpoets.com/?post_type=awesome_core&#038;p=558674</guid>
+		<dc:creator><![CDATA[awesome-xp]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=awesome_core&#038;p=558674</guid>
 		<description></description>
 		<content:encoded><![CDATA[<div class="container">
   <div class="gap-10"></div>
@@ -415,19 +385,15 @@ text-decoration: none;
 		<wp:post_type><![CDATA[awesome_core]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 					<item>
 		<title>scripts</title>
-		<link>http://awxd.wordpoets.com/?awesome_core=scripts</link>
+		<link>https://example.com/?awesome_core=scripts</link>
 		<pubDate>Thu, 11 Apr 2019 04:58:22 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">http://dc.wordpoets.com/?post_type=awesome_core&#038;p=558709</guid>
+		<dc:creator><![CDATA[awesome-xp]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=awesome_core&#038;p=558709</guid>
 		<description></description>
-		<content:encoded><![CDATA[<link rel="shortcut icon" type="image/png" href="[env.get settings.opt-favicon /]"/>		//** this favicon for site **//
+		<content:encoded><![CDATA[[if.not_equal lhs="{settings.opt-favicon}" rhs=""]<link rel="shortcut icon" type="image/png" href="[env.get settings.opt-favicon /]"/>[/if.not_equal]		//** this favicon for site **//
 <script type='text/javascript'>
   aw2=new Array();
   aw2['homeurl']="[aw2.get url.home /]"
@@ -450,21 +416,13 @@ text-decoration: none;
 		<wp:post_type><![CDATA[awesome_core]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_lock]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1798215024:1]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 					<item>
 		<title>init</title>
-		<link>http://awxd.wordpoets.com/?awesome_core=init</link>
+		<link>https://example.com/?awesome_core=init</link>
 		<pubDate>Mon, 23 Sep 2019 09:39:44 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">http://nxt.wpoets.com/?post_type=awesome_core&#038;p=577531</guid>
+		<dc:creator><![CDATA[awesome-xp]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=awesome_core&#038;p=577531</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -480,21 +438,13 @@ text-decoration: none;
 		<wp:post_type><![CDATA[awesome_core]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_lock]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1798216015:1]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 					<item>
 		<title>blog-content-layout</title>
-		<link>http://awxd.wordpoets.com/?awesome_core=blog-content-layout</link>
+		<link>https://example.com/?awesome_core=blog-content-layout</link>
 		<pubDate>Mon, 30 Sep 2019 10:33:31 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">http://nxt.wpoets.com/?post_type=awesome_core&#038;p=850456</guid>
+		<dc:creator><![CDATA[awesome-xp]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=awesome_core&#038;p=850456</guid>
 		<description></description>
 		<content:encoded><![CDATA[[wp.get wp_query.posts o.set=module.posts/]
 [wp.get wp_query.found_posts o.set=module.found_posts/]
@@ -526,19 +476,7 @@ text-decoration: none;
   <div class="container">
   	<div class="row pad-t-4">
 	  	<div class="col-md-12">
-        [if.greater_than lhs="{module.found_posts}" rhs="10"]
-          <div class="gap-10"></div>
-          <div class="js-simple-pagination text-left"></div>
-        [/if.greater_than]
-        <script 
-          type="spa/axn" 
-          axn="root_api.simple_pagination" 
-          simple_pagination=".js-simple-pagination" 
-          url="[php.site_url/]/updates/?pageno=" 
-          per_page_count="6" 
-          total_records="[aw2.get module.found_posts /]" 
-          current_page="[aw2.get request.pageno default=1]">
-        </script>
+        [php.get_the_posts_pagination /]
       </div>
     </div>
   </div>
@@ -556,254 +494,34 @@ text-decoration: none;
 		<wp:post_type><![CDATA[awesome_core]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_lock]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1798223806:1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 					<item>
 		<title>footer</title>
-		<link>http://awxd.wordpoets.com/?awesome_core=footer</link>
+		<link>https://example.com/?awesome_core=footer</link>
 		<pubDate>Mon, 06 Jul 2020 09:56:25 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">https://www.wpoets.com/?post_type=awesome_core&#038;p=862850</guid>
+		<dc:creator><![CDATA[awesome-xp]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=awesome_core&#038;p=862850</guid>
 		<description></description>
-		<content:encoded><![CDATA[[css.style]
-  .footer-wrapper{
-  		.custom-font-size-small{
-      	font-size:14px;
+		<content:encoded><![CDATA[<style>
+  .awx-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--awx-space-2) var(--awx-space-4);padding:var(--awx-space-4);border-top:1px solid hsl(var(--awx-color-border));font-size:var(--awx-font-size--1);color:hsl(var(--awx-color-text-secondary))}
+  .awx-footer ul{display:flex;flex-wrap:wrap;gap:var(--awx-space-1) var(--awx-space-3);list-style:none;margin:0;padding:0}
+  .awx-footer a:hover{color:hsl(var(--awx-color-link-hover))}
+</style>
+<div class="awx-footer">
+  <a class="site-name" href="[php.site_url /]/" rel="home">[wp.get option.blogname /]</a>
+  <nav aria-label="Footer">
+    [wp.menu]
+      {
+        "theme_location": "footer",
+        "container": false,
+        "fallback_cb": false,
+        "echo": false
       }
-  		.footer-pad{
-      	padding-left:40px;
-        padding-right:40px;
-         @media screen and (max-width:767px){
-         	    padding-left: 25px;
-    					padding-right: 25px;
-         }
-      }
-  		.top-section-footer{
-      		padding-bottom:50px;
-          padding-top:50px;
-          @media screen and (max-width:767px){
-          	padding-bottom:20px;
-            padding-top:20px;
-          }
-          .navbar-collapse.collapse{
-            padding:0;
-            box-shadow:none;
-            border:none;
-          }
-          .navbar-nav{
-          	width:100%;
-            li{
-            		width:100%;
-                	a{
-                  	padding:3px 0;
-                    color:#b0b8c8;
-                    font-size:12px;
-                    &:hover{
-                    	background-color:transparent;
-                      color: #f15f25;
-                    }
-                  }
-            }
-          }	
-          .br-left-footer{ 
-            overflow-wrap: break-word;
-             @media screen and (max-width:767px){ 
-                  margin-top: 15px;
-             }
-          }	
-          .desc-footer-middle{
-            padding-left:50px;
-            padding-right:50px;
-            img{
-            	width:155px;
-              
-            }
-         }
-       }
-      .bottom-sec-footer{
-          border-top: 1px solid rgba(0,0,0,.3);
-          padding-top: 30px;
-    			padding-bottom: 30px;
-           @media screen and (max-width:767px){
-          	padding-bottom:15px;
-            padding-top:15px;
-          }
-          ul{
-          	li{
-            	display: inline-block;
-              padding: 0 2px;
-              	a{
-                	color:#a9a9a9;
-                }
-            }
-          }
-       }   
-   }
-    @media screen and (max-width:767px){
-       .social-list{
-       	 margin-bottom:0;
-       } 
-       .footer-wrapper .top-section-footer .desc-footer-middle{
-       		padding-left:15px;
-        	padding-right:15px;
-          margin-top: 20px;
-          margin-bottom: 15px;
-          img{
-              width:130px;
-          }
-       }
-       .footer-wrapper .navbar-nav {
-          margin: 0;
-      }
-      .footer-wrapper .top-section-footer .navbar-collapse.collapse{
-          margin-bottom: 15px;
-      }
-   }
-  #scroll-top {
-      position: fixed;
-      right: 10px;
-      bottom: 40px;
-      cursor: pointer;
-      width: 50px;
-      height: 50px;
-      background-color: #EE8323;
-      text-indent: -9999px;
-      display: none;
-      -webkit-border-radius: 60px;
-      -moz-border-radius: 60px;
-      border-radius: 60px;
-      z-index:99;
-  }
-    
-  #scroll-top span {  
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      margin-left: -8px;
-      margin-top: -12px;
-      height: 0;
-      width: 0;
-      border: 8px solid transparent;
-      border-bottom-color: transparent;
-      border-bottom-color: #ffffff;  
-  } 
-  .copyright-text a{
-      color: #f15f25;
-  }
-  .read_more:hover,.social-share:hover,.contact:hover,.bottom-sec-footer a:hover{
-  		color: #f15f25;
-  }
-[/css.style]
-<section class="footer-wrapper">
-    <div class="container-fluid gray-darker-bg footer-pad">
-      <div class="row top-section-footer">
-             //********** Logo & Description Start Here **********//
-              <div class="col-md-4 desc-footer-middle">
-                <a href="/%5Bphp.site_url%20/%5D" title="wpoets-logo">
-                	<img src="/%5Bphp.site_url%20/%5D/wp-content/uploads/2018/05/WPoets-logo-1.svg" alt="wpoets-logo" class="img-responsive" />
-                </a>
-                <div class="gap-3"></div>
-                <p class="gray-light">[env.get settings.opt-footer_about /]</p>
-                <a href="/%5Benv.get%20settings.opt-read_more_link%20/%5D" 
-                	class="brand-warning text-uppercase read_more font-size-smallest font-medium">
-                	Read More <i class="brand-warning icon-long-arrow-right"></i>
-                </a>
-              </div>
-            //********** Managed Service Menu Start Here **********//
-            <div class="col-md-2">
-              <p class="text-uppercase gray-lighter mar-b-1 font-semibold">Managed Services</p>
-              [wp.menu]
-                {
-                "theme_location": "footer_menu_first",
-                "echo":false,
-                "walker":true
-                }
-             [/wp.menu]
-            </div>
-             //********** EdTech Solutions Menu Start Here **********//
-            <div class="col-md-2">
-            <p class="text-uppercase gray-lighter mar-b-1 font-semibold">EdTech Solutions</p>
-               [wp.menu] 
-                {
-                "theme_location": "footer_menu_second",
-                "echo":false,
-                "walker":true
-                }
-             [/wp.menu]
-            </div>
- 
-            //********** Plug & Play Solutio Menu Start Here **********//
-            <div class="col-md-2">
-            <p class="text-uppercase gray-lighter mar-b-1 font-semibold">Plug & Play Solutions</p>
-              [wp.menu]
-                {
-                "theme_location": "footer_menu_third",
-                "echo":false,
-                "walker":true
-                }
-             [/wp.menu]
-            </div>
-            //********** Quick Links & Contact Us Start Here **********//
-            <div class="col-md-2 gray-darker">
-             <p class="text-uppercase gray-lighter  mar-b-1 font-semibold contact-title">Quick Links</p>
-             [wp.menu]
-                {
-                "theme_location": "footer_menu_fourth",
-                "echo":false,
-                "walker":true
-                }
-             [/wp.menu]
-               <div class="mar-t-4">
-                  <div class="gray-lighter">Call us on:</div>
-                    <p class="font-size-smaller"><a href="tel:[env.get settings.opt-landline-one /]" class="gray-light contact" title=" [env.get settings.opt-landline-one /]">
-                      [env.get settings.opt-landline-one /]</a></p>
-                    <div class="gray-lighter">Email:</div>
-                    <p class="font-size-smaller"><a href="mailto:[env.get settings.opt-email-one /]" class="gray-light contact" title="[env.get settings.opt-email-one /]">
-                      [env.get settings.opt-email-one /]</a></p>
-                    <p class="font-size-smaller"><a href="mailto:[env.get settings.opt-email-two /]" class="gray-light contact" title="Email [env.get settings.opt-email-two /]">
-                      [env.get settings.opt-email-two /]</a></p>  
-                    <div class="gray-lighter">Social Media:</div>
-                    <p>
-                      <a target="_blank" href="/%5Benv.get%20settings.opt-facebook-url%20/%5D" class="social-share social-facebook gray-light " title="facebook" rel="noopener noreferrer">
-                      <i class="icon-facebook font-size-huge"></i>
-                      </a>
-                      <a target="_blank" href="/%5Benv.get%20settings.opt-twitter-url%20/%5D" class="social-share social-twitter icon_style gray-light " title="twitter" rel="noopener noreferrer">
-                        <i class="icon-twitter font-size-huge"></i>
-                      </a>
-                      <a target="_blank" href="/%5Benv.get%20settings.opt-linkedin-url%20/%5D" class="social-share social-linkedin icon_style gray-light " title="linkedin" rel="noopener noreferrer">
-                        <i class="icon-linkedin font-size-huge"></i>
-                      </a>
-                    </p>
-                </div>
-            </div>
-      </div>
-    </div>
-    //********** Copyright Section Start Here **********//
-    <div class="bottom-sec-footer custom-brand-secondary-bg"> 
-        <div class="container">
-          <div class="row">
-            <div class="col-md-6 col-lg-6 col-sm-6 col-12 text-center text-md-left">
-              <span class="font-size-smallest copyright-text">[env.get settings.opt-copyright /]</span>    
-            </div>
-            <div class="col-12 col-lg-6 col-md-6 col-sm-6 text-center text-md-right">
-              <a href="[php.site_url /]/plot" class="font-medium gray-dark pad-x-3">Plot</a>
-              <a href="[php.site_url /]/hub" class="font-medium gray-dark pad-x-3">Hub</a>
-              <a href="[php.site_url /]/hrm" class="font-medium gray-dark pad-x-3">HRM</a>
-              <a href="[php.site_url /]/adi" class="font-medium gray-dark pad-x-3">Adi Granth</a>
-            </div>    
-          </div>
-        </div> 
-    </div>
-    //********** Copyright Section End Here **********//
-</section>
- ]]></content:encoded>
+    [/wp.menu]
+  </nav>
+  //** Copyright text comes from Settings > Copyright Message (opt-copyright) **//
+  <span class="copyright-text">[env.get settings.opt-copyright /]</span>
+</div>]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:post_id>862850</wp:post_id>
 		<wp:post_date><![CDATA[2020-07-06 09:56:25]]></wp:post_date>
@@ -817,55 +535,33 @@ text-decoration: none;
 		<wp:post_type><![CDATA[awesome_core]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_lock]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1798224226:1]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 					<item>
 		<title>header</title>
-		<link>http://awxd.wordpoets.com/?awesome_core=header</link>
+		<link>https://example.com/?awesome_core=header</link>
 		<pubDate>Sat, 11 Jul 2020 16:36:10 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">https://www.wpoets.com/?post_type=awesome_core&#038;p=862892</guid>
+		<dc:creator><![CDATA[awesome-xp]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=awesome_core&#038;p=862892</guid>
 		<description></description>
 		<content:encoded><![CDATA[[templates.add main]
- <header class="[template.unique_class /] navbar_21 uiblock [template.data.section_classes /]">
-  <div class="container-fluid">
-    <div class="row align-items-center justify-content-between">
-      <div class="col-6 col-md-auto text-center">
-        <div class="logo is-inline-flex align-items-center">
-          <a href="[template.data.logo_link default='#' /]" aria-label="Site Logo">
-            <img src="[template.data.logo /]" class="logo-img img-responsive" alt="site-logo" width="165" height="32" loading="lazy">
-          </a>
-        </div>
-      </div>
-      <!--logo ends-->
-      <div class="col-3 col-md site-nav is-static is-md-flex align-items-center justify-content-end">
-        <nav class="no-padding">
-          [wp.menu]
-            {
-              "theme_location": "primary",
-              "echo":false,
-              "walker":true
-            }
-          [/wp.menu]
-        </nav>
-      </div>
-      <div class="col-3 is-md-none">
-        <a href="javascript:void(0)" class="menu-icon" aria-label="Menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </a>
-      </div>
-    </div>
-  </div>
- </header>
+<style>
+  .awx-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--awx-space-2) var(--awx-space-4);padding:var(--awx-space-3) var(--awx-space-4)}
+  .awx-header .site-name{font-family:var(--awx-font-heading);font-size:var(--awx-font-size-2);font-weight:var(--awx-font-weight-bold)}
+  .awx-header ul{display:flex;flex-wrap:wrap;gap:var(--awx-space-1) var(--awx-space-3);list-style:none;margin:0;padding:0}
+  .awx-header a:hover{color:hsl(var(--awx-color-link-hover))}
+</style>
+<div class="awx-header">
+  <a class="site-name" href="[php.site_url /]/" rel="home">[wp.get option.blogname /]</a>
+  <nav aria-label="Primary">
+    [wp.menu]
+      {
+        "theme_location": "primary",
+        "container": false,
+        "echo": false
+      }
+    [/wp.menu]
+  </nav>
+</div>
 [/templates.add]]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:post_id>862892</wp:post_id>
@@ -880,264 +576,15 @@ text-decoration: none;
 		<wp:post_type><![CDATA[awesome_core]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_lock]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1798223439:1]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
-					<item>
-		<title>less-variables</title>
-		<link>http://awxd.wordpoets.com/?post_type=awesome_core&#038;p=1231908</link>
-		<pubDate>Sun, 11 Apr 2021 03:05:37 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">https://www.wpoets.com/?post_type=awesome_core&#038;p=1231908</guid>
-		<description></description>
-		<content:encoded><![CDATA[[mysqli.fetch.meta_keys o.set=module.x]
-    with q0 as (
-
-      SELECT ID
-      FROM `wp_posts`
-      WHERE `post_type` = 'c_skin'
-
-    ),
-    q1 as (
-
-      select meta_key, meta_value from q0
-      join wp_postmeta as a on a.post_id=q0.ID
-
-    )
-
-   select * from q1;
-
-[/mysqli.fetch.meta_keys]
-[module.get x.rows o.set=module.skin /]
-
-[register.less_variables]
- @brand-primary:   [module.get skin.brand-primary default='#ff5722' /];
-  @brand-success:   [module.get skin.brand-success default='#8ec63f' /];
-  @brand-info:      [module.get skin.brand-info default='#01aaad' /];
-  @brand-warning:   [module.get skin.brand-warning default='#f09a09' /];
-  @brand-danger:    [module.get skin.brand-danger default='#d9534f' /];
-  @brand-secondary:	[module.get skin.brand-secondary default='#7cb342' /];
-  @brand-third:		  [module.get skin.brand-third default='#601848' /];
-  @brand-fourth:		[module.get skin.brand-fourth default='#fabe28' /];
-  @brand-fifth:		  [module.get skin.brand-fifth default='#03a9f4' /];
-  @brand-sixth:		  [module.get skin.brand-sixth default='#fff' /];
-  @brand-seventh:		  [module.get skin.brand-seventh default='#fff' /];
-  @brand-black:  		[module.get skin.brand-black default='#000000' /];
-  @brand-white:  		[module.get skin.brand-white default='#ffffff' /];
-  @gray-base:       [module.get skin.gray-base default='#000' /];
-  @gray-darker:     [module.get skin.gray-darker default='#2e3030' /];
-  @gray-dark:       [module.get skin.gray-dark default='#424242' /];
-  @gray:            [module.get skin.gray default='#727272' /];
-  @gray-light:      [module.get skin.gray-light default='#a9a9a9' /];
-  @gray-lighter:    [module.get skin.gray-lighter default='#d5d5d5' /];
-  @gray-white:      [module.get skin.gray-white default='#efefef' /];
-[/register.less_variables]
-
-[register.less_variables]
- @font-family-base: [module.get skin.font-family-base default='"Roboto", sans-serif' /];
- @font-family: 		[module.get skin.font-family default='"Roboto", sans-serif' /];
- 
-  @font-size-smallest:  [module.get skin.font-size-smallest default='12px' /];
-  @font-size-smaller:   [module.get skin.font-size-smaller default='13px' /];
-  @font-size-small:     [module.get skin.font-size-small default='14px' /];
-  @font-size-base:      [module.get skin.font-size-base default='16px' /];
-  @font-size-big:       [module.get skin.font-size-big default='18px' /];
-  @font-size-large:     [module.get skin.font-size-large default='20px' /];
-  @font-size-larger:    [module.get skin.font-size-larger default='24px' /];
-  @font-size-largest:   [module.get skin.font-size-largest default='30px' /];
-  @font-size-huge:      [module.get skin.font-size-huge default='36px' /];
-  @font-size-jumbo:     [module.get skin.font-size-jumbo default='48px' /];
-  @font-size-giant:     [module.get skin.font-size-giant default='68px' /];
-  @font-size-smallest-sm:  [module.get skin.font-size-smallest-sm default='12px' /];
-  @font-size-smaller-sm:   [module.get skin.font-size-smaller-sm default='13px' /];
-  @font-size-small-sm:     [module.get skin.font-size-small-sm default='14px' /];
-  @font-size-base-sm:      [module.get skin.font-size-base-sm default='14px' /];
-  @font-size-big-sm:       [module.get skin.font-size-big-sm default='16px' /];
-  @font-size-large-sm:     [module.get skin.font-size-large-sm default='18px' /];
-  @font-size-larger-sm:    [module.get skin.font-size-larger-sm default='20px' /];
-  @font-size-largest-sm:   [module.get skin.font-size-largest-sm default='24px' /];
-  @font-size-huge-sm:      [module.get skin.font-size-huge-sm default='30px' /];
-  @font-size-jumbo-sm:     [module.get skin.font-size-jumbo-sm default='36px' /];
-  @font-size-giant-sm:     [module.get skin.font-size-giant-sm default='48px' /];
-  @font-size-smallest-xs:  [module.get skin.font-size-smallest-xs default='10px' /];
-  @font-size-smaller-xs:   [module.get skin.font-size-smaller-xs default='12px' /];
-  @font-size-small-xs:     [module.get skin.font-size-small-xs default='13px' /];
-  @font-size-base-xs:      [module.get skin.font-size-base-xs default='14px' /];
-  @font-size-big-xs:       [module.get skin.font-size-big-xs default='16px' /];
-  @font-size-large-xs:     [module.get skin.font-size-large-xs default='19px' /];
-  @font-size-larger-xs:    [module.get skin.font-size-larger-xs default='21px' /];
-  @font-size-largest-xs:   [module.get skin.font-size-largest-xs default='28px' /];
-  @font-size-huge-xs:      [module.get skin.font-size-huge-xs default='32px' /];
-  @font-size-jumbo-xs:     [module.get skin.font-size-jumbo-xs default='36px' /];
-  @font-size-giant-xs:     [module.get skin.font-size-giant-xs default='48px' /];
-[/register.less_variables]
-
-[register.less_variables]
- @line-height-1:		[module.get skin.line-height-1 default='1.5' /];
-  @line-height-2:		[module.get skin.line-height-2 default='1.5' /];
-  @line-height-3:		[module.get skin.line-height-3 default='1.6' /];
-  @line-height-4:		[module.get skin.line-height-4 default='1.75' /];
-  @line-height-5:		[module.get skin.line-height-5 default='1.6' /]; 
-  @line-height-6:		[module.get skin.line-height-6 default='1.5' /]; 
-  @line-height-7:		[module.get skin.line-height-7 default='1.3' /]; 
-  @line-height-8:		[module.get skin.line-height-8 default='1.3' /]; 
-  @line-height-9:		[module.get skin.line-height-9 default='1.25' /];   
-  @line-height-10:	[module.get skin.line-height-10 default='1.2' /];   
-  @line-height-11:	[module.get skin.line-height-11 default='1.1' /];
-  @line-height-sm-1:	[module.get skin.line-height-sm-1 default='1.5' /];
-  @line-height-sm-2:	[module.get skin.line-height-sm-2 default='1.5' /];
-  @line-height-sm-3:	[module.get skin.line-height-sm-3 default='1.6' /];
-  @line-height-sm-4:	[module.get skin.line-height-sm-4 default='1.75' /];
-  @line-height-sm-5:	[module.get skin.line-height-sm-5 default='1.6' /]; 
-  @line-height-sm-6:	[module.get skin.line-height-sm-6 default='1.5' /]; 
-  @line-height-sm-7:	[module.get skin.line-height-sm-7 default='1.3' /]; 
-  @line-height-sm-8:	[module.get skin.line-height-sm-8 default='1.3' /]; 
-  @line-height-sm-9:	[module.get skin.line-height-sm-9 default='1.25' /];   
-  @line-height-sm-10:	[module.get skin.line-height-sm-10 default='1.2' /];   
-  @line-height-sm-11:	[module.get skin.line-height-sm-11 default='1.1' /];
-  @line-height-xs-1:	[module.get skin.line-height-xs-1 default='1.5' /];
-  @line-height-xs-2:	[module.get skin.line-height-xs-2 default='1.5' /];
-  @line-height-xs-3:	[module.get skin.line-height-xs-3 default='1.5' /];
-  @line-height-xs-4:	[module.get skin.line-height-xs-4 default='1.5' /];
-  @line-height-xs-5:	[module.get skin.line-height-xs-5 default='1.5' /]; 
-  @line-height-xs-6:	[module.get skin.line-height-xs-6 default='1.4' /]; 
-  @line-height-xs-7:	[module.get skin.line-height-xs-7 default='1.3' /]; 
-  @line-height-xs-8:	[module.get skin.line-height-xs-8 default='1.3' /]; 
-  @line-height-xs-9:	[module.get skin.line-height-xs-9 default='1.25' /];   
-  @line-height-xs-10:	[module.get skin.line-height-xs-10 default='1.2' /];   
-  @line-height-xs-11:	[module.get skin.line-height-xs-11 default='1.2' /]; 
-[/register.less_variables]
-
-[register.less_variables]
-  @gap-1:		[module.get skin.gap-1 default='5px' /];
-  @gap-2:		[module.get skin.gap-2 default='10px' /];
-  @gap-3:		[module.get skin.gap-3 default='15px' /];
-  @gap-4:		[module.get skin.gap-4 default='20px' /];
-  @gap-5:		[module.get skin.gap-5 default='25px' /];
-  @gap-6:		[module.get skin.gap-6 default='30px' /];
-  @gap-7:		[module.get skin.gap-7 default='40px' /];
-  @gap-8:		[module.get skin.gap-8 default='50px' /];
-  @gap-9:		[module.get skin.gap-9 default='60px' /];
-  @gap-10:	[module.get skin.gap-10 default='70px' /];
-  
-  @gap-xs-1:		[module.get skin.gap-xs-1 default='5px' /];
-  @gap-xs-2:		[module.get skin.gap-xs-2 default='10px' /];
-  @gap-xs-3:		[module.get skin.gap-xs-3 default='15px' /];
-  @gap-xs-4:		[module.get skin.gap-xs-4 default='20px' /];
-  @gap-xs-5:		[module.get skin.gap-xs-5 default='20px' /];
-  @gap-xs-6:		[module.get skin.gap-xs-6 default='20px' /];
-  @gap-xs-7:		[module.get skin.gap-xs-7 default='20px' /];
-  @gap-xs-8:		[module.get skin.gap-xs-8 default='25px' /];
-  @gap-xs-9:		[module.get skin.gap-xs-9 default='30px' /];
-  @gap-xs-10:	[module.get skin.gap-xs-10 default='35px' /];
-[/register.less_variables]
-
-[register.less_variables]
- @pad-1:		[module.get skin.pad-1 default='5px' /];
-  @pad-2:		[module.get skin.pad-2 default='10px' /];
-  @pad-3:		[module.get skin.pad-3 default='12px' /];
-  @pad-4:		[module.get skin.pad-4 default='15px' /];
-  @pad-5:		[module.get skin.pad-5 default='20px' /];
-  @pad-6:		[module.get skin.pad-6 default='25px' /];
-  @pad-7:		[module.get skin.pad-7 default='30px' /];
-  @pad-8:		[module.get skin.pad-8 default='40px' /];
-  @pad-9:		[module.get skin.pad-9 default='50px' /];
-  @pad-10:	[module.get skin.pad-10 default='60px' /];
-[/register.less_variables]]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>1231908</wp:post_id>
-		<wp:post_date><![CDATA[2021-04-11 03:05:37]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2021-04-11 03:05:37]]></wp:post_date_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[less-variables__trashed]]></wp:post_name>
-		<wp:status><![CDATA[trash]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[awesome_core]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_lock]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1798214907:1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_status]]></wp:meta_key>
-		<wp:meta_value><![CDATA[publish]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_time]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1798215056]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_desired_post_slug]]></wp:meta_key>
-		<wp:meta_value><![CDATA[less-variables]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
-					<item>
-		<title>gutenberg-blocks</title>
-		<link>http://awxd.wordpoets.com/?post_type=awesome_core&#038;p=1232394</link>
-		<pubDate>Thu, 16 Sep 2021 08:37:05 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">https://wpoets.com/?post_type=awesome_core&#038;p=1232394</guid>
-		<description></description>
-		<content:encoded><![CDATA[[acf_blocks.register service_handler='gt_block.banner-layout.banner_1']
-{
-  "name"             	: "banner-1",
-	"title"             : "Banner 1",
-	"description"       : "Banner 1",
-	"category"          : "layout",
-  "icon"							: "dashicons-editor-insertmore",
-  "keywords"          : "add Banner 1, add Banner 1"
-}
-[/acf_blocks.register]
-]]></content:encoded>
-		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>1232394</wp:post_id>
-		<wp:post_date><![CDATA[2021-09-16 08:37:05]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2021-09-16 08:37:05]]></wp:post_date_gmt>
-		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
-		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
-		<wp:post_name><![CDATA[gutenberg-blocks__trashed]]></wp:post_name>
-		<wp:status><![CDATA[trash]]></wp:status>
-		<wp:post_parent>0</wp:post_parent>
-		<wp:menu_order>0</wp:menu_order>
-		<wp:post_type><![CDATA[awesome_core]]></wp:post_type>
-		<wp:post_password><![CDATA[]]></wp:post_password>
-		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_lock]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1798214919:1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_status]]></wp:meta_key>
-		<wp:meta_value><![CDATA[publish]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_trash_meta_time]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1798215067]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_wp_desired_post_slug]]></wp:meta_key>
-		<wp:meta_value><![CDATA[gutenberg-blocks]]></wp:meta_value>
-		</wp:postmeta>
-							</item>
+					
+					
 					<item>
 		<title>apps</title>
-		<link>http://awxd.wordpoets.com/?awesome_core=apps</link>
+		<link>https://example.com/?awesome_core=apps</link>
 		<pubDate>Thu, 18 Nov 2021 05:29:00 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">https://www.wpoets.com/?post_type=awesome_core&#038;p=1237797</guid>
+		<dc:creator><![CDATA[awesome-xp]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=awesome_core&#038;p=1237797</guid>
 		<description></description>
 		<content:encoded><![CDATA[[app.register awesome-css title="Awesome CSS"]
 	[collection]
@@ -1178,21 +625,13 @@ text-decoration: none;
 		<wp:post_type><![CDATA[awesome_core]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_lock]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1798217477:1]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 					<item>
 		<title>tokens</title>
-		<link>http://awxd.wordpoets.com/?awesome_core=tokens</link>
+		<link>https://example.com/?awesome_core=tokens</link>
 		<pubDate>Fri, 25 Dec 2026 16:24:47 +0000</pubDate>
-		<dc:creator><![CDATA[amit]]></dc:creator>
-		<guid isPermaLink="false">http://awxd.wordpoets.com/?post_type=awesome_core&#038;p=1237805</guid>
+		<dc:creator><![CDATA[awesome-xp]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=awesome_core&#038;p=1237805</guid>
 		<description></description>
 		<content:encoded><![CDATA[[templates.add main]
   [arr.create o.set="template.hardcoded_defaults"]
@@ -1553,14 +992,6 @@ text-decoration: none;
 		<wp:post_type><![CDATA[awesome_core]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-														<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1]]></wp:meta_value>
-		</wp:postmeta>
-							<wp:postmeta>
-		<wp:meta_key><![CDATA[_edit_lock]]></wp:meta_key>
-		<wp:meta_value><![CDATA[1798217122:1]]></wp:meta_value>
-		</wp:postmeta>
 							</item>
 				</channel>
 </rss>
